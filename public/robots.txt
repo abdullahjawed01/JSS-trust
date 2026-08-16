@@ -1,0 +1,8 @@
+# Robots.txt for Jagvandan Sewa Sansthan (JSS Trust)
+# Production URL: https://jsstrustindia.org
+
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://jsstrustindia.org/sitemap.xml
